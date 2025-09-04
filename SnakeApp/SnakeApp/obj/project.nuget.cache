@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "PJqpUACs9AEOQ0MI2/P7UjI9dnSSWD0r1KpQh8hDFv7yJ2Pq5+TRtbSybm/k+3GwrIKKuqNJ7jfVHA5qn5LscQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Alienz\\source\\repos\\SnakeApp\\SnakeApp\\SnakeApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Alienz\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.19\\microsoft.windowsdesktop.app.ref.6.0.19.nupkg.sha512",
+    "C:\\Users\\Alienz\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.19\\microsoft.netcore.app.ref.6.0.19.nupkg.sha512",
+    "C:\\Users\\Alienz\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.19\\microsoft.aspnetcore.app.ref.6.0.19.nupkg.sha512",
+    "C:\\Users\\Alienz\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\6.0.19\\microsoft.netcore.app.host.win-x64.6.0.19.nupkg.sha512"
+  ],
+  "logs": []
+}
